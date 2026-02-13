@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Para Ariana 💖</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    text-align:center;
+    font-family: Arial;
+    background:#ffe6f0;
+}
+
+/* Imagen inicial */
+.snoopy{
+    width:200px;
+    margin-top:60px;
+}
+
+/* Pantalla final */
+#pantallaSi{
+    display:none;
+    margin-top:50px;
+    animation: aparecer 1s ease forwards;
+}
+
+/* Imagen del gatito */
+#pantallaSi img{
+    width:250px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+/* Animación */
+@keyframes aparecer{
+    from{opacity:0; transform:scale(0.8);}
+    to{opacity:1; transform:scale(1);}
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    margin:10px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div id="contenido">
+
+<img src="snoopy.png" class="snoopy">
+
+<h1>Para Ariana 💖</h1>
+<h2>¿Quieres ser mi San Valentín? 💘</h2>
+
+<button onclick="mostrarSi()">Sí 🥺</button>
+<button onmouseover="moverNo()" id="noBtn">No 😞</button>
+
+</div>
+
+<div id="pantallaSi">
+
+<img src="gatito.png">
+
+<h1 style="color:black; font-size:45px;">
+Shii JAJSJASJ 🥺💗‼️
+</h1>
+
+</div>
+
+<script>
+function mostrarSi(){
+    document.getElementById("contenido").style.display="none";
+    document.getElementById("pantallaSi").style.display="block";
+}
+
+function moverNo(){
+    const btn = document.getElementById("noBtn");
+    const x = Math.random()*(window.innerWidth-100);
+    const y = Math.random()*(window.innerHeight-50);
+    btn.style.position="absolute";
+    btn.style.left = x+"px";
+    btn.style.top = y+"px";
+}
+</script>
+
+</body>
+</html>
